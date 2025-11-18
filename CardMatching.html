@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fruit Memory Game</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <div class="navbar">
+    <div class="title">🍏 Fruit Memory Game</div>
+    <button id="menuBtn">Menu</button>
+  </div>
+
+  <div id="levels"></div>
+  <div id="game">
+    <h2 id="levelTitle"></h2>
+    <div id="stats">
+      <span id="moves">Moves: 0</span>
+      <span id="timer">Time: 0s</span>
+    </div>
+
+    <div class="grid" id="grid"></div>
+
+    <div style="margin-top:20px; text-align:center;">
+      <button id="prevBtn">Previous</button>
+      <button id="nextBtn">Next</button>
+    </div>
+  </div>
+
+  <script src="./game.js">
+  </script>
+</body>
+
+</html>
